@@ -1,4 +1,3 @@
-```kotlin
 /*
  * ============================================================================
  * DEK YUDI FILM - Aplikasi Streaming Film Indonesia Native Android
